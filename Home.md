@@ -6,3 +6,5 @@ If you have trouble setting up the project on eclipse do the following:
 2) add the downloaded git repo as files to the project created in 1
 
 3) enjoy
+
+4) use DesktopLauncher in desktop folder to start project
